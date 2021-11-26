@@ -1,0 +1,5 @@
+# Descripción del problema
+
+En este proyecto se pretende implementar una aplicación desktop que permite el almacenamiento de galerías de imágenes para múltiples usuarios, con la posibilidad de reponerse a fallos y aplicando algoritmos de compresión esta debe ser implementada en C++ para Linux. El proyecto posee varios problemas a resolver, el primer problema a resolver es el que se pueden generar varias galerías la cuales poseen sus distintivos usuarios, los cuales estos usuarios deben poder autentificarse, además la galería permite observar varias imágenes y permite ver el Metadata de estas.
+
+El segundo problema es que las imágenes deben distribuirse en un arreglo de discos virtuales mediante la utilizacion del RAID 5. El tercer problema es el de implementar la base de datos MongoDB para guardar la información de los usuarios y la MetaData de las imágenes y el ultimo problema está relacionado con la información que se almacena en cada bloque de los discos del RAID (partes de la imagen) debe utilizarse el algoritmo de compresión Huffman Code. Cada vez que se desea acceder a esta información se debe descomprimirse usando el mismo algoritmo
